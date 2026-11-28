@@ -115,6 +115,70 @@ python3 partstech_agent.py tools     # list Cotlet.dev tools
 python3 partstech_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in PartsTech
+
+These are real jobs PartsTech users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in PartsTech account.
+
+### Quotes and parts search
+
+#### Can AI search PartsTech for every part on tomorrow's jobs and show price and ETA by supplier?
+
+Yes. PartsTech searches many suppliers at once, one job at a time. With Cotlet, ChatGPT or Claude works in your signed-in PartsTech account, searches every part on your list and shows price and ETA by supplier with the best option marked. It orders nothing.
+
+Ask your agent: "Here are tomorrow's jobs. Search PartsTech for every part and list price and ETA by supplier, with the best option marked."
+
+#### Can AI quote my tire sizes across the cheapest tire suppliers in PartsTech and add my markup?
+
+Partly. PartsTech's tire comparison needs the Plus or Complete plan to reach all tire suppliers. With Cotlet, your agent searches each tire size in your signed-in account, picks the 3 cheapest suppliers and adds your markup to each price. It orders nothing.
+
+Ask your agent: "Quote these tire sizes with the 3 cheapest tire suppliers in PartsTech and give me a price with my markup of 30 percent."
+
+#### Can AI search PartsTech for my shop supplies and tell me which ones it does not show?
+
+Yes. With Cotlet, ChatGPT or Claude searches each item on your list in your signed-in PartsTech account, such as brake fluid or butt connectors, and lists what it found and what is missing so you can buy those elsewhere. It orders nothing.
+
+Ask your agent: "I need brake fluid, wire loom and butt connectors. Search PartsTech for each and list what is missing so I can buy it elsewhere."
+
+#### Can AI add my Worldpac and RepairLink supplier accounts to PartsTech?
+
+Partly. PartsTech has you add each supplier with your own account number. With Cotlet, your agent opens the supplier setup in your signed-in PartsTech account and fills in the numbers you give it. Cotlet does not store passwords, so you type any password yourself. Nothing is saved until you say yes.
+
+Ask your agent: "Add my Worldpac and RepairLink accounts as suppliers in PartsTech. I will give you the account numbers. Stop before saving."
+
+### Orders, spend and margin
+
+#### How do I see which PartsTech orders are not delivered yet and flag the ones that will miss the promised time?
+
+Yes. With Cotlet, ChatGPT or Claude reads Recent Orders in your signed-in PartsTech account, lists every order not delivered yet with its supplier and ETA and flags the ones that miss the time you promised the customer. It changes nothing.
+
+Ask your agent: "Which PartsTech orders are not delivered yet and when are they due? Flag anything that will miss the job's promised time."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to email you the late orders.
+
+#### How much did I spend with each supplier in PartsTech last month, and can I get it in a sheet?
+
+Yes. PartsTech Analytics shows order frequency, average price, brands and your most used supplier. With Cotlet, your agent reads Analytics and Recent Orders in your signed-in account and puts spend per supplier and per part in your Google Sheet. Nothing is added until you say yes.
+
+Ask your agent: "How much did I spend with each PartsTech supplier last month and on which parts? Put it in my Google Sheet."
+
+As an API endpoint: Yes. Save the report as an endpoint in Cotlet that returns spend by supplier and month as JSON, and call it monthly from n8n, Make or Zapier.
+
+#### Can AI check the parts on my invoices against my PartsTech markup matrix and list the low-margin ones?
+
+Partly. PartsTech keeps your retail pricing matrix on the Plus plan, and it shows what you paid. With Cotlet, your agent compares the cost of each part with your matrix and the price on your invoices, signed in in the same Cloud Browser, and lists parts sold under 60 percent margin. It changes nothing.
+
+Ask your agent: "Check the parts on this month's invoices against my PartsTech markup matrix and list the ones sold under 60 percent margin."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email you the low-margin parts.
+
+#### How do I get my PartsTech order history into a spreadsheet without an API key?
+
+Yes. PartsTech gives API keys only to software developers who sign an agreement, not to a shop. With Cotlet, your agent opens Recent Orders in your signed-in account and adds each order to your sheet with supplier, part, cost and repair order. Nothing is added until you say yes.
+
+Ask your agent: "Put every PartsTech order from the last quarter in my Google Sheet with supplier, part, cost and repair order."
+
+As an API endpoint: Yes. Save the read as an endpoint in Cotlet that returns your orders as JSON, and call it weekly from n8n, Make or Zapier to keep the sheet up to date.
+
 ## Questions from PartsTech users
 
 **Does PartsTech have an API?**
