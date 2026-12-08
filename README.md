@@ -141,7 +141,7 @@ Ask your agent: "I need brake fluid, wire loom and butt connectors. Search Parts
 
 #### Can AI add my Worldpac and RepairLink supplier accounts to PartsTech?
 
-Partly. PartsTech has you add each supplier with your own account number. With Cotlet, your agent opens the supplier setup in your signed-in PartsTech account and fills in the numbers you give it. Cotlet does not store passwords, so you type any password yourself. Nothing is saved until you say yes.
+Partly. PartsTech has you add each supplier with your own account number. With Cotlet, your agent opens the supplier setup in your signed-in PartsTech account, fills in the numbers you give it and saves each supplier. Cotlet does not store passwords, so you type any password yourself. Nothing is saved until you say yes.
 
 Ask your agent: "Add my Worldpac and RepairLink accounts as suppliers in PartsTech. I will give you the account numbers. Stop before saving."
 
